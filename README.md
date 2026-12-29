@@ -19,33 +19,37 @@ I am currently building a portfolio of end-to-end data analytics projects, cover
 | Business Analytics | Profitability Analysis, RFM Segmentation, Scenario Analysis |
 | Development | Git, GitHub, VS Code |
 
-## Featured Project
+## Featured Projects
 
-### Retail Profitability Analysis & Discount Strategy Optimization
+### 01 — Retail Profitability & Discount Strategy
 
-An end-to-end business analytics project investigating retail profitability across the United States and Canada using the fictional Tableau Sample Superstore dataset.
+Investigated profitability, discount effectiveness and customer
+behavior across $2.33M in fictional retail sales.
 
 **Tools:** Excel · Python · PostgreSQL · Tableau
 
-[![Retail Profitability Dashboard](https://raw.githubusercontent.com/waiyanthecoder/retail-profitability-analysis/main/images/executive_overview.png)](https://public.tableau.com/views/Retail_Profitability_Analysis_17983137194770/01-ExecutiveOverview)
+- Analyzed 5,111 orders across 804 customers.
+- Identified 304 loss-making products accounting for $77,634 in net losses.
+- Evaluated alternative discount strategies under different demand assumptions.
 
-**Key findings**
+[View Project](https://github.com/waiyanthecoder/retail-profitability-analysis) · [Interactive Dashboard](https://public.tableau.com/views/Retail_Profitability_Analysis_17983137194770/01-ExecutiveOverview)
 
-- Analyzed $2.33M in revenue across 5,111 orders and 804 customers.
-- Identified 304 loss-making products generating $77,634 in combined net losses.
-- Found that sales lines with discounts of 30% or more generated approximately $136,021 in net losses.
-- Identified that 11.6% of order lines contributed 64.2% of total revenue.
-- Modeled alternative discount strategies to evaluate potential profitability improvements under different demand assumptions.
+---
 
-**Project deliverables**
+### 02 — SaaS Subscription Retention & Revenue Exposure
 
-- Automated Python data preparation pipeline
-- 12 PostgreSQL scripts
-- 10 analytical reports
-- 3 interactive Tableau dashboards
-- Business recommendations and scenario analysis
+Investigated early subscription endings and recurring revenue
+exposure using synthetic SaaS data.
 
-[View Project Repository](https://github.com/waiyanthecoder/retail-profitability-analysis) · [Explore Interactive Dashboard](https://public.tableau.com/views/Retail_Profitability_Analysis_17983137194770/01-ExecutiveOverview)
+**Tools:** Python · PostgreSQL · Tableau
+
+- Analyzed 2,486 paid subscriptions across 417 accounts.
+- Identified a 95.94% 90-day subscription retention rate.
+- Investigated $245,677 in monthly recurring revenue exposure.
+- Found that 95 of 101 early endings occurred while another
+  paid subscription remained active on the same account.
+
+[View Project](https://github.com/waiyanthecoder/saas-customer-retention-analysis) · [Interactive Dashboard](https://public.tableau.com/views/SaaS_Customer_Retention_Analysis/SaaSsubscriptionretention)
 
 ## Education & Experience
 
